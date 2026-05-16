@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>MAXYKEYS LIFEMUSIC - Premium Music Software & Instruments</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Paystack JS -->
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== HEADER / NAVIGATION ==================== -->
+    <header>
+        <div class="container header-container">
+            <div class="logo-area">
+                <!-- NEW LOGO CODE (use this instead) -->
+<div class="logo-placeholder" style="background-image: url('images/00c25d12c2f39097afc3548de57d316e.jpg'); background-size: cover; background-position: center;">
+    <!-- remove the <i> tag -->
+</div>
+                <div class="logo-text">
+                    <h1>MAXYKEYS<span>LIFEMUSIC</span></h1>
+                    <p>Your Ghanaian Music Hub</p>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#products" class="nav-link">Shop</a></li>
+                    <li><a href="#" id="whatsapp-chat"><i class="fab fa-whatsapp"></i> Chat</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <!-- Search Toggle & Bar -->
+                <div class="search-wrapper">
+                    <button id="search-toggle"><i class="fas fa-search"></i></button>
+                    <input type="text" id="search-input" placeholder="Search products..." autocomplete="off">
+                </div>
+                <button id="cart-btn" class="cart-button">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav" id="mobile-nav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#" id="whatsapp-chat-mobile"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ==================== INTRO SECTION (HOME) ==================== -->
+    <section id="home" class="intro-section">
+        <div class="intro-overlay"></div>
+        <div class="container intro-content">
+            <div class="intro-text">
+                <h2>Welcome to <span class="highlight">MAXYKEYS LIFEMUSIC</span></h2>
+                <p>Your one-stop destination for premium music software, professional instruments, and studio gear. Elevate your sound today!</p>
+                <a href="#products" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="owner-card">
+ 
+
+<!-- NEW CODE - Replace with your image -->
+<div class="owner-image">
+    <img src="images/profile.jpg" alt="Opoku Maxwell" style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover;">
+</div>
+                <h3>Opoku Maxwell</h3>
+                <p>Founder & CEO</p>
+                <p><i class="fas fa-map-marker-alt"></i> Accra, Ghana</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About <span>MAXYKEYS LIFEMUSIC</span></h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Founded by Opoku Maxwell, MAXYKEYS LIFEMUSIC is dedicated to providing Ghanaian musicians, producers, and hobbyists with world-class music software and instruments. We believe that quality gear should be accessible to every creative soul.</p>
+                    <p>From powerful DAWs and virtual instruments to professional guitars, keyboards, and studio monitors — we curate only the best products to fuel your musical journey. Join our community and experience the rhythm of excellence!</p>
+                    <div class="features-list">
+                        <span><i class="fas fa-check-circle"></i> 100% Authentic Products</span>
+                        <span><i class="fas fa-check-circle"></i> Secure Payment (Paystack)</span>
+                        <span><i class="fas fa-check-circle"></i> Fast Delivery Across Ghana</span>
+                        <span><i class="fas fa-check-circle"></i> 24/7 Customer Support</span>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="img-placeholder large-placeholder"><i class="fas fa-headphones"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRODUCTS / SHOP SECTION ==================== -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Our <span>Products</span></h2>
+            <!-- Category Filters -->
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="software">🎹 Software</button>
+                <button class="filter-btn" data-category="instruments">🎸 Instruments</button>
+                <button class="filter-btn" data-category="gadgets">🎧 Gadgets</button>
+            </div>
+            <!-- Products Grid -->
+            <div class="products-grid" id="products-grid"></div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER SECTION ==================== -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <div class="logo-placeholder mini-logo"><i class="fas fa-music"></i></div>
+                <h3>MAXYKEYS LIFEMUSIC</h3>
+                <p>© 2026 | All Rights Reserved</p>
+            </div>
+            <div class="footer-text">
+                <p><i class="fas fa-envelope"></i> support@maxykeysmusic.com</p>
+                <p><i class="fas fa-phone-alt"></i> +233 50 313 9412</p>
+                <p><i class="fab fa-whatsapp"></i> WhatsApp: 0503139412</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/16zon4tPhb/"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/opokumaxwell256?igsh=c2thaXQwNGx6b2oy"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@maxykeys?_r=1&_t=ZS-94LhUU5lEB7"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== CART MODAL ==================== -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content cart-modal-content">
+            <span class="close-modal">&times;</span>
+            <h2><i class="fas fa-shopping-cart"></i> Your Cart</h2>
+            <div class="cart-items-container" id="cart-items-container">
+                <!-- dynamic cart items -->
+                <p class="empty-cart-msg">Your cart is empty.</p>
+            </div>
+            <!-- User Details Form -->
+            <div class="user-details-section">
+                <h3>Contact Details</h3>
+                <form id="cart-user-form">
+                    <input type="text" id="user-name" placeholder="Full Name" required>
+                    <span class="error-msg" id="name-error"></span>
+                    <input type="email" id="user-email" placeholder="Email Address" required>
+                    <span class="error-msg" id="email-error"></span>
+                    <input type="tel" id="user-phone" placeholder="Phone Number (e.g. 024XXXXXXX)" required>
+                    <span class="error-msg" id="phone-error"></span>
+                </form>
+            </div>
+            <!-- Total Amount -->
+            <div class="total-amount-section">
+                <h3>Total Amount: <span id="cart-total">₵0.00</span></h3>
+            </div>
+            <!-- Actions -->
+            <div class="cart-actions">
+                <button id="continue-shopping" class="btn-secondary">Continue Shopping</button>
+                <button id="checkout-btn" class="btn-primary">Checkout (Paystack)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== SUMMARY MODAL (after payment) ==================== -->
+    <div id="summary-modal" class="modal">
+        <div class="modal-content summary-content">
+            <span class="close-summary">&times;</span>
+            <div id="summary-details"></div>
+            <button id="ok-summary-btn" class="btn-primary">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
